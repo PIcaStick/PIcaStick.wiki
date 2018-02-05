@@ -1,5 +1,3 @@
-# PIcaStick
-
 ## What's PIcaStick ?
 
 _[TODO] presentation to complete_
