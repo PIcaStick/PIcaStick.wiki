@@ -4,7 +4,7 @@ _[TODO] presentation to complete_
 
 ## Functionalities
 
-Check the current developed functionalities and the roadmap for current et futur developing ones.
+Check the [[available functionalities|Functionalities]] and the [[roadmap|Roadmap]] for current et futur developing ones.
 
 ## Technicals details
 
