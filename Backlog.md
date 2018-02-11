@@ -1,6 +1,6 @@
 All the features ideas.
 
-* [ ] #1 Share the viewing mobile's photos on the TV
+* [ ] [#1](##1) Share the viewing mobile's photos on the TV
     * [ ] #1.1 Choose a subset of the mobile's photos as an album
     * [ ] #1.1.1 The album can be modified when played
     * [ ] #1.1.2 A photo can be in more than one album
