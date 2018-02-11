@@ -13,30 +13,42 @@ All the features ideas.
   * [ ] #1.5 Play an album on the TV
 * [ ] #2 Share the viewing mobile's videos on the TV
 
-
-
-
-
-
-
-
-
+jhklhjk
 
 jhklhjk
 
+jhklhjk
 
 jhklhjk
 
+jhklhjk
 
 jhklhjk
 
-
-
-
-
-
-
-
-
+jhklhjk
 
 jhklhjk
+
+jhklhjk
+
+jhklhjk
+
+jhklhjk
+
+jhklhjk
+
+jhklhjk
+
+jhklhjk
+
+jhklhjk
+
+jhklhjk
+
+jhklhjk
+
+jhklhjk
+
+jhklhjk
+
+[jhklhjk](#test)
