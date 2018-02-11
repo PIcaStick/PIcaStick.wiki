@@ -8,7 +8,7 @@ Check the [[available functionalities|Functionalities]] implemented, the [[roadm
 
 ## Technicals details
 
-Check the [[git-flow branching workflow|Git workflow]].
+Check the [[git-flow branching workflow|https://danielkummer.github.io/git-flow-cheatsheet/]].
 
 _[TODO] architecture details, constraints and installation procedure to complete_
 
