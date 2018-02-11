@@ -12,3 +12,31 @@ All the features ideas.
      * [ ] #1.4.3 automatically go to next photo
   * [ ] #1.5 Play an album on the TV
 * [ ] #2 Share the viewing mobile's videos on the TV
+
+
+
+
+
+
+
+
+
+
+jhklhjk
+
+
+jhklhjk
+
+
+jhklhjk
+
+
+
+
+
+
+
+
+
+
+jhklhjk
